@@ -30,8 +30,11 @@ declare global {
   }
 }
 
-const runtimeEvents: RuntimeEvent[] = [];
-window.__runtimeEvents = runtimeEvents;
+// One timeline per page, shared by every application on it. Each bundle has
+// its own copy of this module, so it must append to an existing timeline
+// instead of replacing it (otherwise the last-loaded application would
+// discard every event recorded before it).
+const runtimeEvents: RuntimeEvent[] = (window.__runtimeEvents ??= []);
 
 export function recordRuntimeEvent(
   application: string,

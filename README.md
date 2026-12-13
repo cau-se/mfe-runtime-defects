@@ -20,6 +20,33 @@ catch it.
 
 ---
 
+## Reproducing the paper's results
+
+Every benchmark in the paper is replicated by an automated Playwright suite in
+[`e2e/`](./e2e/README.md). It checks each measured value against the value
+reported in the paper and writes the raw observations as JSON:
+
+```bash
+# Node.js >= 24.15.0 and Google Chrome
+cd e2e
+npm ci
+npm run build:apps      # installs and builds all applications and stylesheets
+npx playwright test     # 86 tests, ~4 minutes
+npm run summarize       # results/SUMMARY.md: the paper's tables, recomputed
+```
+
+| Paper | Test project | Archived observations |
+|---|---|---|
+| E1b routing replication, Table `tab:replication`, NSDR, CAR | `e1-routing` | [`data/…/e1/`](./data/2026-12-12-replication/e1) |
+| E2/E3 token strategies, Table `tab:token-strategies`, RLR | `e2-e3-tokens` | [`data/…/tokens/`](./data/2026-12-12-replication/tokens) |
+| plain-HTML and Lit baselines, STNC | `baselines` | — |
+
+The reference run is archived in [`data/2026-12-12-replication`](./data/README.md)
+(all 86 tests passed). E1a, the exploratory manual runs, is described in
+[Suggested experiment sequence](#suggested-experiment-sequence) below.
+
+---
+
 ## Repository structure
 
 ```
@@ -32,7 +59,9 @@ mfe-runtime-defects/
     ├── micro-frontend-2/       Angular 21.2.6   (port 4302)
     ├── micro-frontend-3/       Angular 20.3.19  (port 4303)
     └── micro-frontend-4/       Angular 22.2.0   (port 4304)
-└── 04-tailwind-css/            Token configurations + probe harness + RESULTS.md
+├── 04-tailwind-css/            Token configurations + probe harness + RESULTS.md
+├── e2e/                        Playwright replication suite for all benchmarks
+└── data/                       Archived observations (JSON timelines, computed styles, generated CSS)
 ```
 
 Each subfolder has its own README with details:
@@ -41,6 +70,8 @@ Each subfolder has its own README with details:
 - [02 — Lit web components](./02-lit-web-components/README.md)
 - [03 — Angular Elements](./03-angular-elements/README.md)
 - [04 — Tailwind CSS v4 tokens](./04-tailwind-css/README.md)
+- [e2e — automated replication](./e2e/README.md)
+- [data — archived observations](./data/README.md)
 
 ---
 
@@ -71,8 +102,12 @@ exact versions behind the committed numbers are recorded in
 
 ## Prerequisites
 
-- **Node.js 20 or newer** (any recent LTS works; the Dockerfiles use Node 20)
+- **Node.js 24.15.0 or newer** (or 22.22.3+). The Angular 22 CLI of
+  micro-frontend-4 refuses older versions; the other applications build with
+  it as well.
 - **npm** (bundled with Node)
+- **Google Chrome** for the automated suite (or Playwright's Chromium, see
+  [`e2e/README.md`](./e2e/README.md))
 - **Docker** — optional, only for serving the MFEs as separate origins
 
 No global packages are needed.
@@ -110,8 +145,30 @@ This is the main experiment. Five applications run on five ports:
 
 Then open **http://localhost:4200**. The shell header lists all four
 micro-frontends with their Angular versions in parentheses. Clicking one
-loads that MFE's production script (`http://localhost:430N/main.js`) from a
+loads that MFE's script (`http://localhost:430N/main.js`) from a
 **different origin** and renders it into the shell page.
+
+Expect the two Angular 20 micro-frontends to stay empty, with
+`NG0908: In this configuration Angular requires Zone.js` in the console: the
+Angular 21 shell is zoneless and does not load Zone.js, which Angular 20
+requires by default. This is the version-sensitive failure reported in the
+paper.
+
+### Benchmark switches
+
+All applications read the same configuration at startup
+(`src/harness-config.ts`). For manual runs, set it in DevTools and reload:
+
+```js
+localStorage.setItem('mfe-harness', JSON.stringify({ mitigation: 'uhs+guard' }));
+localStorage.removeItem('mfe-harness'); // back to the defaults
+```
+
+| Key | Default | Values |
+|---|---|---|
+| `startRouterOnMount` | `true` | micro-frontend routers start when their element is first mounted. `createApplication` + `createCustomElement` never start the router on their own. |
+| `mitigation` | `'none'` | `'uhs'`, `'guard'`, `'uhs+guard'` (see `src/history-mitigation.ts` in each micro-frontend) |
+| `scriptType` | `'module'` | `'classic'`: the shell injects the bundles as classic scripts. The Angular 20 bundles end in `export default …` and then fail to parse. |
 
 > For a faithful "deployment-like" setup, serve the MFEs from Docker instead
 > of the dev server. Each MFE folder contains a `Dockerfile` and an
@@ -122,11 +179,19 @@ loads that MFE's production script (`http://localhost:430N/main.js`) from a
 > # repeat for mfe2 (4302), mfe3 (4303), mfe4 (4304)
 > ```
 >
-> If you see `Script error.` with no details in the console, the MFE scripts
-> are being blocked by the same-origin policy — the dev server / nginx CORS
-> configuration must be in place (this is a documented part of the study:
-> cross-origin script failures degrade error reporting to an opaque
-> `ErrorEvent`).
+> If you see `Script error.` with no details in the console, an error was
+> thrown by a script from another origin: the browser hides its message,
+> file and stack from the page (the shell injects the scripts without a
+> `crossorigin` attribute). One cause is `scriptType: 'classic'` with the
+> Angular 20 bundles (a SyntaxError on `export default`). Cross-origin script
+> failures degrading error reporting to an opaque `ErrorEvent` is a
+> documented part of the study.
+>
+> Note for the Docker setup: micro-frontend-4's production configuration uses
+> `"outputHashing": "all"`, so its production build contains
+> `main-<hash>.js` and no `main.js`. The shell requests `main.js`, and
+> `nginx.conf` answers missing `.js` files with 404, so micro-frontend-4 does
+> not load from the Docker image. micro-frontends 1–3 use `"outputHashing": "none"`.
 
 ---
 
@@ -210,11 +275,14 @@ Fields per record:
 | `historyLength`  | `window.history.length` at event time                          |
 | `details`        | Event-specific payload (target URL, error object, state passed to pushState, …) |
 
+All applications append to the **same** timeline (`window.__runtimeEvents`).
 Because each application patches `history` by **chaining** onto the previous
-patch, one navigation can appear in the timeline from several applications'
-instrumentation. Deduplicate by `timestamp` when building tables; the
-`application` fields on the duplicates show *which apps were active* when the
-shared history changed — itself a relevant observation.
+patch, one `pushState`/`replaceState` call appears once per instrumented
+application. The `application` field of these records says whose wrapper
+logged the call, **not who issued it**: deduplicate by `timestamp` when
+building tables, and use the automated suite in [`e2e/`](./e2e/README.md),
+which attributes every history write to the issuing bundle through the call
+stack.
 
 ---
 
@@ -281,14 +349,24 @@ wildcards cause one router to intercept navigations initiated by another.
 Each router is internally correct in isolation; the conflict is a property
 of concurrent subscription to a shared channel.
 
+In the Angular example the same mechanism appears without any wildcard: every
+started micro-frontend router reacts to every `popstate`. When the restored
+URL belongs to another unit, the router fails with `NG04002` and writes its
+own previous URL back into the shared history entry (`replaceState`), so the
+address bar and the displayed view diverge. This happens with identical
+framework versions too (see the homogeneous control in `e2e/`).
+
 **D3 — Multi-version runtime collision (Angular-specific, example 03).**
 Deploying micro-frontends built on different major versions of the same
-framework introduces additional hazards: global API patching (e.g. by
-`zone.js`) affecting a co-deployed application, duplicate framework runtime
-bundles increasing memory and parse cost, and divergent navigation-state
-formats written to the single shared `window.history.state` by incompatible
-router implementations. These hazards are specific to the multi-version
-composition scenario.
+framework introduces additional hazards. The one reproduced here is a changed
+framework default: Angular 20 applications require the page-global,
+single-instance Zone.js by default, Angular 21 and later are zoneless. An
+Angular 20 micro-frontend in an Angular 21 shell therefore fails to bootstrap
+(`NG0908`) unless another unit on the page happens to load Zone.js. The
+history-state format written by the router is the same in Angular 20.0.0
+through 22.2.0, so the version sensitivity is not a history-state
+incompatibility. Duplicate framework runtimes additionally increase memory and
+parse cost.
 
 ---
 

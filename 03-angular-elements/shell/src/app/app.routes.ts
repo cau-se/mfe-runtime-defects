@@ -1,4 +1,5 @@
 import { Routes } from '@angular/router';
+import { About } from './about/about';
 import { Home } from './home/home';
 import { MicroFrontend1Rendering } from './micro-frontend-1-rendering/micro-frontend-1-rendering';
 import { MicroFrontend2Rendering } from './micro-frontend-2-rendering/micro-frontend-2-rendering';
@@ -25,6 +26,10 @@ export const routes: Routes = [
   {
     path: 'home',
     component: Home,
+  },
+  {
+    path: 'about',
+    component: About,
   },
   {
     path: '',

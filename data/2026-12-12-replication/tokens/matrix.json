@@ -1,0 +1,389 @@
+{
+  "browser": "chromium 159.0.8154.58",
+  "tailwind": "4.2.2",
+  "measuredAt": "2026-12-12T01:03:02.115Z",
+  "cells": [
+    {
+      "configuration": "A",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-indirect",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "global",
+      "colourName": "green"
+    },
+    {
+      "configuration": "A",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-indirect",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#0a7d3f",
+      "outcome": "resolved",
+      "scope": "global",
+      "colourName": "green"
+    },
+    {
+      "configuration": "B",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-indirect-fallback",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "global",
+      "colourName": "green"
+    },
+    {
+      "configuration": "B",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-indirect-fallback",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#0a7d3f",
+      "outcome": "resolved",
+      "scope": "global",
+      "colourName": "green"
+    },
+    {
+      "configuration": "C",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-direct",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "global",
+      "colourName": "purple"
+    },
+    {
+      "configuration": "C",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-direct",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "#0a7d3f",
+      "outcome": "resolved",
+      "scope": "global",
+      "colourName": "purple"
+    },
+    {
+      "configuration": "D",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(226, 83, 63)",
+      "tokenName": "--color-inline",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "global",
+      "colourName": "red"
+    },
+    {
+      "configuration": "D",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-inline",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#0a7d3f",
+      "outcome": "resolved",
+      "scope": "global",
+      "colourName": "green"
+    },
+    {
+      "configuration": "A",
+      "declaresLocally": true,
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "tokenName": "--color-indirect",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "<guaranteed-invalid or absent>",
+      "innerVariable": "#e2533f",
+      "outcome": "INVALID (declaration discarded)",
+      "scope": "local",
+      "colourName": "transparent"
+    },
+    {
+      "configuration": "A",
+      "declaresLocally": false,
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "tokenName": "--color-indirect",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "<guaranteed-invalid or absent>",
+      "innerVariable": "<absent>",
+      "outcome": "INVALID (declaration discarded)",
+      "scope": "local",
+      "colourName": "transparent"
+    },
+    {
+      "configuration": "B",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-indirect-fallback",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "local",
+      "colourName": "purple"
+    },
+    {
+      "configuration": "B",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-indirect-fallback",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "<absent>",
+      "outcome": "resolved",
+      "scope": "local",
+      "colourName": "purple"
+    },
+    {
+      "configuration": "C",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-direct",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "local",
+      "colourName": "purple"
+    },
+    {
+      "configuration": "C",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-direct",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "<absent>",
+      "outcome": "resolved",
+      "scope": "local",
+      "colourName": "purple"
+    },
+    {
+      "configuration": "D",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(226, 83, 63)",
+      "tokenName": "--color-inline",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "<guaranteed-invalid or absent>",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "local",
+      "colourName": "red"
+    },
+    {
+      "configuration": "D",
+      "declaresLocally": false,
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "tokenName": "--color-inline",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "<guaranteed-invalid or absent>",
+      "innerVariable": "<absent>",
+      "outcome": "INVALID (declaration discarded)",
+      "scope": "local",
+      "colourName": "transparent"
+    }
+  ],
+  "isolated": [
+    {
+      "configuration": "A",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-indirect",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "global"
+    },
+    {
+      "configuration": "A",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-indirect",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#0a7d3f",
+      "outcome": "resolved",
+      "scope": "global"
+    },
+    {
+      "configuration": "B",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-indirect-fallback",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "global"
+    },
+    {
+      "configuration": "B",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-indirect-fallback",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#0a7d3f",
+      "outcome": "resolved",
+      "scope": "global"
+    },
+    {
+      "configuration": "C",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-direct",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "global"
+    },
+    {
+      "configuration": "C",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-direct",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "#0a7d3f",
+      "outcome": "resolved",
+      "scope": "global"
+    },
+    {
+      "configuration": "D",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(226, 83, 63)",
+      "tokenName": "--color-inline",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "global"
+    },
+    {
+      "configuration": "D",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(10, 125, 63)",
+      "tokenName": "--color-inline",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#0a7d3f",
+      "innerVariable": "#0a7d3f",
+      "outcome": "resolved",
+      "scope": "global"
+    },
+    {
+      "configuration": "A",
+      "declaresLocally": true,
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "tokenName": "--color-indirect",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "<guaranteed-invalid or absent>",
+      "innerVariable": "#e2533f",
+      "outcome": "INVALID (declaration discarded)",
+      "scope": "local"
+    },
+    {
+      "configuration": "A",
+      "declaresLocally": false,
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "tokenName": "--color-indirect",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "<guaranteed-invalid or absent>",
+      "innerVariable": "<absent>",
+      "outcome": "INVALID (declaration discarded)",
+      "scope": "local"
+    },
+    {
+      "configuration": "B",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-indirect-fallback",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "local"
+    },
+    {
+      "configuration": "B",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-indirect-fallback",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "<absent>",
+      "outcome": "resolved",
+      "scope": "local"
+    },
+    {
+      "configuration": "C",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-direct",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "local"
+    },
+    {
+      "configuration": "C",
+      "declaresLocally": false,
+      "backgroundColor": "rgb(106, 76, 147)",
+      "tokenName": "--color-direct",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "#6a4c93",
+      "innerVariable": "<absent>",
+      "outcome": "resolved",
+      "scope": "local"
+    },
+    {
+      "configuration": "D",
+      "declaresLocally": true,
+      "backgroundColor": "rgb(226, 83, 63)",
+      "tokenName": "--color-inline",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "<guaranteed-invalid or absent>",
+      "innerVariable": "#e2533f",
+      "outcome": "resolved",
+      "scope": "local"
+    },
+    {
+      "configuration": "D",
+      "declaresLocally": false,
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "tokenName": "--color-inline",
+      "tokenDeclaredAt": "stylesheet not readable",
+      "tokenComputedValue": "<guaranteed-invalid or absent>",
+      "innerVariable": "<absent>",
+      "outcome": "INVALID (declaration discarded)",
+      "scope": "local"
+    }
+  ],
+  "consistency": {
+    "identical": 16,
+    "total": 16
+  },
+  "rlr": {
+    "local": 6,
+    "total": 16
+  },
+  "control": {
+    "indirect": "transparent",
+    "direct": "red"
+  }
+}

@@ -23,6 +23,6 @@
 */
 @import "tailwindcss";
 
-@theme inline {
+@theme {
   --color-app-primary: var(--app-color-primary);
 }

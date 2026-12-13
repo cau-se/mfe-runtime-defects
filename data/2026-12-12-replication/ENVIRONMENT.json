@@ -1,0 +1,24 @@
+{
+  "archivedAt": "2026-12-12T01:11:53.262Z",
+  "browser": {
+    "channel": "chrome",
+    "e1": "chromium 159.0.8154.58",
+    "tokens": "chromium 159.0.8154.58",
+    "headless": true
+  },
+  "playwright": "1.57.0",
+  "node": "24.0.0",
+  "os": "Darwin 27.2.0",
+  "angular": {
+    "shell": "21.2.6",
+    "micro-frontend-1": "20.0.0",
+    "micro-frontend-2": "21.2.6",
+    "micro-frontend-3": "20.3.19",
+    "micro-frontend-4": "22.2.0"
+  },
+  "zoneJs": "0.15.1",
+  "angularBuildMode": "development (ng build --configuration development), one origin per application",
+  "tailwindcss": "4.2.2",
+  "tailwindCli": "4.2.2",
+  "lit": "3.3.3"
+}

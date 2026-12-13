@@ -1,0 +1,51 @@
+name: replicate
+
+# Re-runs every benchmark of the paper and uploads the observations.
+# Uses Playwright's bundled Chromium; the archived reference run in data/ used
+# Google Chrome 159.0.8154.58.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  replicate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: e2e
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.15.0
+
+      - name: Install Playwright
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Build applications and stylesheets
+        run: npm run build:apps
+
+      - name: Run replication suite
+        run: npx playwright test
+        env:
+          PW_CHANNEL: chromium
+
+      - name: Summarize
+        if: always()
+        run: |
+          npm run summarize
+          cat results/SUMMARY.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: replication-results
+          path: |
+            e2e/results/
+            e2e/playwright-report/

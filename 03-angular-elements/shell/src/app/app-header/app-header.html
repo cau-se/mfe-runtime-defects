@@ -3,6 +3,9 @@
     <a routerLink="/home" class="text-sm font-semibold">MFE Runtime Defects</a>
     <span class="text-xs text-neutral-400">Angular {{ angularVersion }}</span>
     <nav class="flex gap-5 text-sm">
+      <a routerLink="/about"
+         routerLinkActive="text-neutral-900"
+         class="text-neutral-600 hover:text-neutral-900">About</a>
       @for (link of links; track link.route) {
         <a [routerLink]="link.route"
            routerLinkActive="text-neutral-900"

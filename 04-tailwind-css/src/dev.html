@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+  TEMPORARY talk demo page — driven by scripts/dev-watch.js.
+
+  One element, one utility (.bg-app-primary), one local token value.
+  The ONLY thing that changes is line 26 of src/index.css:
+
+      @theme inline { --color-app-primary: var(--app-color-primary); }  -> RED
+      @theme        { --color-app-primary: var(--app-color-primary); }  -> TRANSPARENT
+
+  The watcher rebuilds the CSS and reloads this page automatically.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>@theme vs @theme inline — live demo</title>
+    <link href="/dist/output.css" rel="stylesheet" />
+    <style>
+      body { font-family: ui-sans-serif, system-ui, sans-serif; padding: 32px; max-width: 860px; }
+      .box { border: 1px dashed #999; color: #fff; }
+      #mode {
+        display: inline-block; font: 14px/1.4 ui-monospace, monospace;
+        padding: 4px 10px; border-radius: 6px; background: #111; color: #9fb3c8;
+      }
+      pre { background: #111; color: #9fb3c8; padding: 12px; white-space: pre-wrap; font-size: 12px; }
+      .verdict-fail { color: #ff6b6b; }
+      .verdict-ok { color: #7bd88f; }
+    </style>
+  </head>
+  <body>
+    <h2>One keyword apart: <code>@theme</code> vs <code>@theme inline</code></h2>
+    <p>Current build: <span id="mode">building…</span></p>
+
+    <div
+      id="box"
+      class="box bg-app-primary p-10 text-lg"
+      style="--app-color-primary: blue"
+    >
+      Expected: red — the value is declared right here on this element
+    </div>
+
+    <pre id="out">measuring…</pre>
+
+    <script>
+      const cs = getComputedStyle(document.getElementById('box'));
+      const color = cs.backgroundColor;
+      const failed = color === 'rgba(0, 0, 0, 0)' || color === 'transparent';
+      document.getElementById('out').innerHTML =
+        `background-color: ${color}\n` +
+        `--app-color-primary on element: ${cs.getPropertyValue('--app-color-primary').trim()}\n` +
+        `<span class="${failed ? 'verdict-fail' : 'verdict-ok'}">` +
+        (failed
+          ? 'TRANSPARENT — var() chain resolved at :root, guaranteed-invalid at computed-value time'
+          : 'RESOLVED — inline substituted the value into the utility, chain resolved on the element') +
+        `</span>`;
+
+      fetch('/__mode').then((r) => r.json()).then(({ mode }) => {
+        document.getElementById('mode').textContent =
+          mode === 'inline' ? '@theme inline' : '@theme';
+      });
+
+      // Auto-reload when the watcher finishes a rebuild (named event only:
+      // the initial "connected" data event must NOT trigger a reload).
+      new EventSource('/__reload').addEventListener('reload', () => location.reload());
+    </script>
+  </body>
+</html>

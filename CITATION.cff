@@ -1,8 +1,25 @@
-cff-version: 0.0.2
+cff-version: 1.2.0
 message: "If you use this mfe-runtime-defects repository for your experiments and research, please cite it as below."
+type: software
+title: "Micro-frontends runtime defects"
+abstract: >-
+  Benchmarks, replication suite and archived observations for runtime defects
+  in composed micro-frontend architectures: framework-version heterogeneity and
+  shared browser history (Angular 20, 21, 22) and design-token resolution
+  (plain CSS, Lit with Shadow DOM, Tailwind CSS 4).
 authors:
   - family-names: Lando
     given-names: Billy
-title: "Micro-frontends runtime defects"
-version: 0.0.2
-date-released: 2026-09-25
+repository-code: "https://github.com/cau-se/mfe-runtime-defects"
+keywords:
+  - micro-frontends
+  - runtime coupling
+  - evolvability
+  - Angular
+  - CSS custom properties
+  - replication package
+version: 0.1.0
+date-released: 2026-12-12
+# After archiving a release on Zenodo, add its DOI:
+# doi: 10.5281/zenodo.XXXXXXX
+# and add `license:` once a LICENSE file is in the repository.

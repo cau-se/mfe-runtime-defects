@@ -5,5 +5,5 @@
 @source "../src";
 
 @theme {
-  --color-indirect-fallback: var(--app-color-primary, #e2533f);
+  --color-indirect-fallback: var(--app-color-primary, #6a4c93);
 }

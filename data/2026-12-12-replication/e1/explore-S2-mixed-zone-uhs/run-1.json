@@ -1,0 +1,1302 @@
+{
+  "config": {
+    "id": "explore-S2-mixed-zone-uhs",
+    "sequence": "S2",
+    "zone": true,
+    "mitigation": "uhs"
+  },
+  "run": 1,
+  "startedAt": "2026-12-12T01:02:56.297Z",
+  "browser": "chromium 159.0.8154.58",
+  "angularVersions": {
+    "SHELL": "21.2.6",
+    "MFE-1": "20.0.0",
+    "MFE-4": "22.2.0"
+  },
+  "bootstrapErrors": {},
+  "steps": [
+    {
+      "index": 0,
+      "label": "initial load /micro-frontend-1",
+      "action": "load",
+      "crossesBoundary": false,
+      "path": "/micro-frontend-1",
+      "urlOwner": "MFE-1",
+      "view": "app-micro-frontend-1-rendering",
+      "viewOwner": "MFE-1",
+      "mfeRendered": true,
+      "divergent": false,
+      "popstates": 0,
+      "routersResponding": [
+        "SHELL",
+        "MFE-1"
+      ],
+      "historyWrites": [
+        {
+          "kind": "replaceState",
+          "issuer": "SHELL",
+          "beforePath": "/micro-frontend-1",
+          "url": "/micro-frontend-1",
+          "state": {
+            "navigationId": 1
+          },
+          "step": 0
+        },
+        {
+          "kind": "replaceState",
+          "issuer": "MFE-1",
+          "beforePath": "/micro-frontend-1",
+          "url": "/micro-frontend-1",
+          "state": {
+            "navigationId": 1
+          },
+          "step": 0
+        }
+      ],
+      "foreignWrites": 0,
+      "consoleErrors": []
+    },
+    {
+      "index": 1,
+      "label": "-> /home",
+      "action": "click",
+      "crossesBoundary": false,
+      "path": "/home",
+      "urlOwner": "SHELL",
+      "view": "app-home",
+      "viewOwner": "SHELL",
+      "mfeRendered": null,
+      "divergent": false,
+      "popstates": 0,
+      "routersResponding": [
+        "SHELL"
+      ],
+      "historyWrites": [
+        {
+          "kind": "pushState",
+          "issuer": "SHELL",
+          "beforePath": "/micro-frontend-1",
+          "url": "/home",
+          "state": {
+            "navigationId": 2
+          },
+          "step": 1
+        }
+      ],
+      "foreignWrites": 0,
+      "consoleErrors": []
+    },
+    {
+      "index": 2,
+      "label": "-> /micro-frontend-4",
+      "action": "click",
+      "crossesBoundary": false,
+      "path": "/micro-frontend-4",
+      "urlOwner": "MFE-4",
+      "view": "app-micro-frontend-4-rendering",
+      "viewOwner": "MFE-4",
+      "mfeRendered": true,
+      "divergent": false,
+      "popstates": 0,
+      "routersResponding": [
+        "SHELL",
+        "MFE-4"
+      ],
+      "historyWrites": [
+        {
+          "kind": "pushState",
+          "issuer": "SHELL",
+          "beforePath": "/home",
+          "url": "/micro-frontend-4",
+          "state": {
+            "navigationId": 3
+          },
+          "step": 2
+        },
+        {
+          "kind": "replaceState",
+          "issuer": "MFE-4",
+          "beforePath": "/micro-frontend-4",
+          "url": "/micro-frontend-4",
+          "state": {
+            "navigationId": 1
+          },
+          "step": 2
+        }
+      ],
+      "foreignWrites": 0,
+      "consoleErrors": []
+    },
+    {
+      "index": 3,
+      "label": "back",
+      "action": "back",
+      "crossesBoundary": true,
+      "path": "/home",
+      "urlOwner": "SHELL",
+      "view": "app-home",
+      "viewOwner": "SHELL",
+      "mfeRendered": null,
+      "divergent": false,
+      "popstates": 1,
+      "routersResponding": [
+        "SHELL",
+        "MFE-1",
+        "MFE-4"
+      ],
+      "historyWrites": [
+        {
+          "kind": "replaceState",
+          "issuer": "SHELL",
+          "beforePath": "/home",
+          "url": "/home",
+          "state": {
+            "navigationId": 4
+          },
+          "step": 3
+        },
+        {
+          "kind": "replaceState",
+          "issuer": "MFE-1",
+          "beforePath": "/home",
+          "url": "/home",
+          "state": {
+            "navigationId": 2
+          },
+          "step": 3
+        },
+        {
+          "kind": "replaceState",
+          "issuer": "MFE-4",
+          "beforePath": "/home",
+          "url": "/home",
+          "state": {
+            "navigationId": 2
+          },
+          "step": 3
+        }
+      ],
+      "foreignWrites": 2,
+      "consoleErrors": []
+    },
+    {
+      "index": 4,
+      "label": "back",
+      "action": "back",
+      "crossesBoundary": true,
+      "path": "/micro-frontend-1",
+      "urlOwner": "MFE-1",
+      "view": "app-micro-frontend-1-rendering",
+      "viewOwner": "MFE-1",
+      "mfeRendered": true,
+      "divergent": false,
+      "popstates": 1,
+      "routersResponding": [
+        "SHELL",
+        "MFE-1"
+      ],
+      "historyWrites": [
+        {
+          "kind": "replaceState",
+          "issuer": "SHELL",
+          "beforePath": "/micro-frontend-1",
+          "url": "/micro-frontend-1",
+          "state": {
+            "navigationId": 5
+          },
+          "step": 4
+        },
+        {
+          "kind": "replaceState",
+          "issuer": "MFE-1",
+          "beforePath": "/micro-frontend-1",
+          "url": "/micro-frontend-1",
+          "state": {
+            "navigationId": 3
+          },
+          "step": 4
+        }
+      ],
+      "foreignWrites": 0,
+      "consoleErrors": []
+    },
+    {
+      "index": 5,
+      "label": "forward",
+      "action": "forward",
+      "crossesBoundary": true,
+      "path": "/home",
+      "urlOwner": "SHELL",
+      "view": "app-home",
+      "viewOwner": "SHELL",
+      "mfeRendered": null,
+      "divergent": false,
+      "popstates": 1,
+      "routersResponding": [
+        "SHELL",
+        "MFE-1"
+      ],
+      "historyWrites": [
+        {
+          "kind": "replaceState",
+          "issuer": "SHELL",
+          "beforePath": "/home",
+          "url": "/home",
+          "state": {
+            "navigationId": 6
+          },
+          "step": 5
+        },
+        {
+          "kind": "replaceState",
+          "issuer": "MFE-1",
+          "beforePath": "/home",
+          "url": "/home",
+          "state": {
+            "navigationId": 4
+          },
+          "step": 5
+        }
+      ],
+      "foreignWrites": 1,
+      "consoleErrors": []
+    }
+  ],
+  "runtimeEvents": [
+    {
+      "timestamp": "2026-12-12T01:02:53.048Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": null,
+      "historyLength": 2,
+      "details": {
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.052Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": null,
+      "historyLength": 2,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.055Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "url": "/micro-frontend-1",
+        "from": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.137Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.140Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.141Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.142Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "url": "/micro-frontend-1",
+        "from": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.672Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.674Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.pushState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "state": {
+          "navigationId": 2
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.675Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.pushState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "state": {
+          "navigationId": 2
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:53.678Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 3,
+      "details": {
+        "url": "/home",
+        "from": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.237Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 3,
+      "details": {
+        "url": "/micro-frontend-4"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.239Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.pushState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 3,
+      "details": {
+        "state": {
+          "navigationId": 3
+        },
+        "url": "/micro-frontend-4"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.241Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.pushState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 3,
+      "details": {
+        "state": {
+          "navigationId": 3
+        },
+        "url": "/micro-frontend-4"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.243Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/micro-frontend-4",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-4",
+        "from": "/micro-frontend-4"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.321Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/micro-frontend-4",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-4"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.325Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-4",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-4"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.326Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-4",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-4"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.327Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-4",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-4"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.328Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/micro-frontend-4",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-4",
+        "from": "/micro-frontend-4"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.828Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "popstate",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 2
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.828Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "popstate",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 2
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.829Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "popstate",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 2
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.830Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.833Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 4
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.834Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 4
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.835Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 4
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.837Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home",
+        "from": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.839Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.840Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 2
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.842Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 2
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.843Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 2
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.844Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home",
+        "from": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.846Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.848Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 2
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.849Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 2
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.850Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 2
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:54.852Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home",
+        "from": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.320Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "popstate",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.321Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "popstate",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.321Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "popstate",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.323Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.325Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 5
+        },
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.326Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 5
+        },
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.328Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 5
+        },
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.330Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 5
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-1",
+        "from": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.332Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 5
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.334Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 5
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 3
+        },
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.335Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 5
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 3
+        },
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.336Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 5
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 3
+        },
+        "url": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.338Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/micro-frontend-1",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-1",
+        "from": "/micro-frontend-1"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.810Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "popstate",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 2
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.810Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "popstate",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 2
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.810Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "popstate",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 2
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.813Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.815Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 6
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.817Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 6
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.818Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 6
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.820Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 6
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home",
+        "from": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.822Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 6
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.823Z",
+      "application": "MFE-4",
+      "angularVersion": "22.2.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 6
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 4
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.824Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 6
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 4
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.826Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 6
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 4
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:02:55.827Z",
+      "application": "MFE-1",
+      "angularVersion": "20.0.0",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/home",
+        "from": "/home"
+      }
+    }
+  ],
+  "metrics": {
+    "rendered": [
+      1,
+      1
+    ],
+    "boundaryBack": [
+      0,
+      2
+    ],
+    "mfeToMfeBack": [
+      0,
+      0
+    ],
+    "car": 3,
+    "failures": 0,
+    "diagnosed": 0,
+    "foreignWrites": 3,
+    "consoleErrors": 0,
+    "bootstrapErrors": []
+  }
+}

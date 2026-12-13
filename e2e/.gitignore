@@ -1,0 +1,9 @@
+node_modules/
+# Build output of scripts/build-apps.mjs
+.apps/
+# Playwright output (traces, HTML/JSON report; contain local absolute paths)
+test-results/
+playwright-report/
+# Working output of the last run. Archive a run with `npm run archive`
+# (copies it to ../data/<date>/), which is the version-controlled dataset.
+results/

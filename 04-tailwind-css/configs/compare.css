@@ -22,12 +22,14 @@
 
 /* B - indirection with a fallback value. */
 @theme {
-  --color-indirect-fallback: var(--app-color-primary, #e2533f);
+  --color-indirect-fallback: var(--app-color-primary, #6a4c93);
 }
 
-/* C - concrete value, no indirection. */
+/* C - concrete value, no indirection. Purple #6a4c93 is deliberately distinct from
+   both the element value and the foreign :root value, so each rendered colour
+   identifies the scope that decided it. */
 @theme {
-  --color-direct: #e2533f;
+  --color-direct: #6a4c93;
 }
 
 /* D - the same indirection as A, but declared `inline`. Tailwind substitutes

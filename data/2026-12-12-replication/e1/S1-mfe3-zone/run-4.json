@@ -1,0 +1,683 @@
+{
+  "config": {
+    "id": "S1-mfe3-zone",
+    "sequence": "S1",
+    "mfe": 3,
+    "zone": true,
+    "label": "S1 & 20.3.19 & yes"
+  },
+  "run": 4,
+  "startedAt": "2026-12-12T01:00:04.460Z",
+  "browser": "chromium 159.0.8154.58",
+  "angularVersions": {
+    "SHELL": "21.2.6",
+    "MFE-3": "20.3.19"
+  },
+  "bootstrapErrors": {},
+  "steps": [
+    {
+      "index": 0,
+      "label": "load /home",
+      "action": "load",
+      "crossesBoundary": false,
+      "path": "/home",
+      "urlOwner": "SHELL",
+      "view": "app-home",
+      "viewOwner": "SHELL",
+      "mfeRendered": null,
+      "divergent": false,
+      "popstates": 0,
+      "routersResponding": [
+        "SHELL"
+      ],
+      "historyWrites": [
+        {
+          "kind": "replaceState",
+          "issuer": "SHELL",
+          "beforePath": "/home",
+          "url": "/home",
+          "state": {
+            "navigationId": 1
+          },
+          "step": 0
+        }
+      ],
+      "foreignWrites": 0,
+      "consoleErrors": []
+    },
+    {
+      "index": 1,
+      "label": "-> /about",
+      "action": "click",
+      "crossesBoundary": false,
+      "path": "/about",
+      "urlOwner": "SHELL",
+      "view": "app-about",
+      "viewOwner": "SHELL",
+      "mfeRendered": null,
+      "divergent": false,
+      "popstates": 0,
+      "routersResponding": [
+        "SHELL"
+      ],
+      "historyWrites": [
+        {
+          "kind": "pushState",
+          "issuer": "SHELL",
+          "beforePath": "/home",
+          "url": "/about",
+          "state": {
+            "navigationId": 2
+          },
+          "step": 1
+        }
+      ],
+      "foreignWrites": 0,
+      "consoleErrors": []
+    },
+    {
+      "index": 2,
+      "label": "-> /micro-frontend-3",
+      "action": "click",
+      "crossesBoundary": false,
+      "path": "/micro-frontend-3",
+      "urlOwner": "MFE-3",
+      "view": "app-micro-frontend-3-rendering",
+      "viewOwner": "MFE-3",
+      "mfeRendered": true,
+      "divergent": false,
+      "popstates": 0,
+      "routersResponding": [
+        "SHELL",
+        "MFE-3"
+      ],
+      "historyWrites": [
+        {
+          "kind": "pushState",
+          "issuer": "SHELL",
+          "beforePath": "/about",
+          "url": "/micro-frontend-3",
+          "state": {
+            "navigationId": 3
+          },
+          "step": 2
+        },
+        {
+          "kind": "replaceState",
+          "issuer": "MFE-3",
+          "beforePath": "/micro-frontend-3",
+          "url": "/micro-frontend-3",
+          "state": {
+            "navigationId": 1
+          },
+          "step": 2
+        }
+      ],
+      "foreignWrites": 0,
+      "consoleErrors": []
+    },
+    {
+      "index": 3,
+      "label": "back",
+      "action": "back",
+      "crossesBoundary": true,
+      "path": "/micro-frontend-3",
+      "urlOwner": "MFE-3",
+      "view": "app-about",
+      "viewOwner": "SHELL",
+      "mfeRendered": null,
+      "divergent": true,
+      "popstates": 1,
+      "routersResponding": [
+        "SHELL",
+        "MFE-3"
+      ],
+      "historyWrites": [
+        {
+          "kind": "replaceState",
+          "issuer": "SHELL",
+          "beforePath": "/about",
+          "url": "/about",
+          "state": {
+            "navigationId": 4
+          },
+          "step": 3
+        },
+        {
+          "kind": "replaceState",
+          "issuer": "MFE-3",
+          "beforePath": "/about",
+          "url": "/micro-frontend-3",
+          "state": {
+            "navigationId": 1
+          },
+          "step": 3
+        }
+      ],
+      "foreignWrites": 1,
+      "consoleErrors": [
+        "error: RuntimeError: NG04002: Cannot match any routes. URL Segment: 'about'\n    at Recognizer.noMatchError (http://localhost:4303/main.js:38042:16)\n    at http://localhost:4303/main.js:38074:24\n    at http://localhost:4303/main.js:2449:33\n    at OperatorSubscriber._error (http://localhost:4303/main.js:1098:13)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at _Observable.init [as _subscribe] (http://localhost:4303/main.js:2099:43)\n    at _Observable._trySubscribe (http://localhost:4303/main.js:1003:23)\n    at http://localhost:4303/main.js:997:117\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2461:21\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at doInnerSub (http://localhost:4303/main.js:2287:40)\n    at outerNext (http://localhost:4303/main.js:2282:54)\n    at OperatorSubscriber._next (http://localhost:4303/main.js:1091:13)\n    at OperatorSubscriber.next (http://localhost:4303/main.js:800:16)\n    at _Observable._subscribe (http://localhost:4303/main.js:1779:18)\n    at _Observable._trySubscribe (http://localhost:4303/main.js:1003:23)\n    at http://localhost:4303/main.js:997:117\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at mergeInternals (http://localhost:4303/main.js:2315:10)\n    at http://localhost:4303/main.js:2339:42\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2480:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2513:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2615:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2559:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at mergeInternals (http://localhost:4303/main.js:2315:10)\n    at http://localhost:4303/main.js:2339:42\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2448:23\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at doInnerSub (http://localhost:4303/main.js:2287:40)\n    at outerNext (http://localhost:4303/main.js:2282:54)\n    at OperatorSubscriber._next (http://localhost:4303/main.js:1091:13)\n    at OperatorSubscriber.next (http://localhost:4303/main.js:800:16)\n    at innerFrom.subscribe.innerSubscriber (http://localhost:4303/main.js:2693:137)\n    at OperatorSubscriber._next (http://localhost:4303/main.js:1091:13)\n    at OperatorSubscriber.next (http://localhost:4303/main.js:800:16)\n    at http://localhost:4303/main.js:1788:20\n    at _ZoneDelegate.invoke (harness:///zone.js:399:28)\n    at Object.onInvoke (http://localhost:4303/main.js:8365:25)\n    at _ZoneDelegate.invoke (harness:///zone.js:398:34)\n    at ZoneImpl.run (harness:///zone.js:114:43)\n    at harness:///zone.js:2538:40\n    at _ZoneDelegate.invokeTask (harness:///zone.js:432:33)\n    at http://localhost:4303/main.js:19546:53\n    at AsyncStackTaggingZoneSpec.onInvokeTask (http://localhost:4303/main.js:19546:34)\n    at _ZoneDelegate.invokeTask (harness:///zone.js:431:38)\n    at Object.onInvokeTask (http://localhost:4303/main.js:8354:25)\n    at _ZoneDelegate.invokeTask (harness:///zone.js:431:38)\n    at ZoneImpl.runTask (harness:///zone.js:162:47)\n    at drainMicroTaskQueue (harness:///zone.js:613:35)\n    at invokeTask (harness:///zone.js:520:21)\n    at ZoneTask.invoke (harness:///zone.js:505:48)\n    at data.args.<computed> (harness:///zone.js:1779:32)",
+        "RuntimeError: NG04002: Cannot match any routes. URL Segment: 'about'\n    at Recognizer.noMatchError (http://localhost:4303/main.js:38042:16)\n    at http://localhost:4303/main.js:38074:24\n    at http://localhost:4303/main.js:2449:33\n    at OperatorSubscriber._error (http://localhost:4303/main.js:1098:13)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at _Observable.init [as _subscribe] (http://localhost:4303/main.js:2099:43)\n    at _Observable._trySubscribe (http://localhost:4303/main.js:1003:23)\n    at http://localhost:4303/main.js:997:117\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2461:21\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at doInnerSub (http://localhost:4303/main.js:2287:40)\n    at outerNext (http://localhost:4303/main.js:2282:54)\n    at OperatorSubscriber._next (http://localhost:4303/main.js:1091:13)\n    at OperatorSubscriber.next (http://localhost:4303/main.js:800:16)\n    at _Observable._subscribe (http://localhost:4303/main.js:1779:18)\n    at _Observable._trySubscribe (http://localhost:4303/main.js:1003:23)\n    at http://localhost:4303/main.js:997:117\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at mergeInternals (http://localhost:4303/main.js:2315:10)\n    at http://localhost:4303/main.js:2339:42\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2480:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2513:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2615:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2559:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at mergeInternals (http://localhost:4303/main.js:2315:10)\n    at http://localhost:4303/main.js:2339:42\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2448:23\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at doInnerSub (http://localhost:4303/main.js:2287:40)\n    at outerNext (http://localhost:4303/main.js:2282:54)\n    at OperatorSubscriber._next (http://localhost:4303/main.js:1091:13)\n    at OperatorSubscriber.next (http://localhost:4303/main.js:800:16)\n    at innerFrom.subscribe.innerSubscriber (http://localhost:4303/main.js:2693:137)\n    at OperatorSubscriber._next (http://localhost:4303/main.js:1091:13)\n    at OperatorSubscriber.next (http://localhost:4303/main.js:800:16)\n    at http://localhost:4303/main.js:1788:20\n    at _ZoneDelegate.invoke (harness:///zone.js:399:28)\n    at Object.onInvoke (http://localhost:4303/main.js:8365:25)\n    at _ZoneDelegate.invoke (harness:///zone.js:398:34)\n    at ZoneImpl.run (harness:///zone.js:114:43)\n    at harness:///zone.js:2538:40\n    at _ZoneDelegate.invokeTask (harness:///zone.js:432:33)\n    at http://localhost:4303/main.js:19546:53\n    at AsyncStackTaggingZoneSpec.onInvokeTask (http://localhost:4303/main.js:19546:34)\n    at _ZoneDelegate.invokeTask (harness:///zone.js:431:38)\n    at Object.onInvokeTask (http://localhost:4303/main.js:8354:25)\n    at _ZoneDelegate.invokeTask (harness:///zone.js:431:38)\n    at ZoneImpl.runTask (harness:///zone.js:162:47)\n    at drainMicroTaskQueue (harness:///zone.js:613:35)\n    at invokeTask (harness:///zone.js:520:21)\n    at ZoneTask.invoke (harness:///zone.js:505:48)\n    at data.args.<computed> (harness:///zone.js:1779:32)"
+      ]
+    },
+    {
+      "index": 4,
+      "label": "forward",
+      "action": "forward",
+      "crossesBoundary": true,
+      "path": "/micro-frontend-3",
+      "urlOwner": "MFE-3",
+      "view": "app-micro-frontend-3-rendering",
+      "viewOwner": "MFE-3",
+      "mfeRendered": true,
+      "divergent": false,
+      "popstates": 1,
+      "routersResponding": [
+        "SHELL"
+      ],
+      "historyWrites": [
+        {
+          "kind": "replaceState",
+          "issuer": "SHELL",
+          "beforePath": "/micro-frontend-3",
+          "url": "/micro-frontend-3",
+          "state": {
+            "navigationId": 5
+          },
+          "step": 4
+        }
+      ],
+      "foreignWrites": 0,
+      "consoleErrors": []
+    }
+  ],
+  "runtimeEvents": [
+    {
+      "timestamp": "2026-12-12T01:00:01.851Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/home",
+      "historyState": null,
+      "historyLength": 2,
+      "details": {
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:01.855Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/home",
+      "historyState": null,
+      "historyLength": 2,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:01.857Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "url": "/home",
+        "from": "/home"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.386Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "url": "/about"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.388Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.pushState",
+      "url": "http://localhost:4200/home",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 2,
+      "details": {
+        "state": {
+          "navigationId": 2
+        },
+        "url": "/about"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.390Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 3,
+      "details": {
+        "url": "/about",
+        "from": "/about"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.906Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 3,
+      "details": {
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.908Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.pushState",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 3,
+      "details": {
+        "state": {
+          "navigationId": 3
+        },
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.910Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-3",
+        "from": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.978Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.981Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.982Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 3
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:02.983Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-3",
+        "from": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.478Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "popstate",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 2
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.478Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "popstate",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 2
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.480Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/about"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.481Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 4
+        },
+        "url": "/about"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.482Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 2
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 4
+        },
+        "url": "/about"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.484Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/about",
+        "from": "/about"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.485Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/about"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.486Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.487Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/about",
+      "historyState": {
+        "navigationId": 4
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 1
+        },
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.488Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "router.navigation-error",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "http://localhost:4200/micro-frontend-3",
+        "error": {
+          "name": "Error"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.489Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "angular.errorHandler",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "message": "NG04002: Cannot match any routes. URL Segment: 'about'",
+        "stack": "Error: NG04002: Cannot match any routes. URL Segment: 'about'\n    at Recognizer.noMatchError (http://localhost:4303/main.js:38042:16)\n    at http://localhost:4303/main.js:38074:24\n    at http://localhost:4303/main.js:2449:33\n    at OperatorSubscriber._error (http://localhost:4303/main.js:1098:13)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at OperatorSubscriber._error (http://localhost:4303/main.js:831:28)\n    at OperatorSubscriber.error (http://localhost:4303/main.js:808:16)\n    at _Observable.init [as _subscribe] (http://localhost:4303/main.js:2099:43)\n    at _Observable._trySubscribe (http://localhost:4303/main.js:1003:23)\n    at http://localhost:4303/main.js:997:117\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2461:21\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at doInnerSub (http://localhost:4303/main.js:2287:40)\n    at outerNext (http://localhost:4303/main.js:2282:54)\n    at OperatorSubscriber._next (http://localhost:4303/main.js:1091:13)\n    at OperatorSubscriber.next (http://localhost:4303/main.js:800:16)\n    at _Observable._subscribe (http://localhost:4303/main.js:1779:18)\n    at _Observable._trySubscribe (http://localhost:4303/main.js:1003:23)\n    at http://localhost:4303/main.js:997:117\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at mergeInternals (http://localhost:4303/main.js:2315:10)\n    at http://localhost:4303/main.js:2339:42\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2480:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2513:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2615:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2559:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at mergeInternals (http://localhost:4303/main.js:2315:10)\n    at http://localhost:4303/main.js:2339:42\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2448:23\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at http://localhost:4303/main.js:2140:12\n    at OperatorSubscriber.<anonymous> (http://localhost:4303/main.js:1059:18)\n    at http://localhost:4303/main.js:997:46\n    at errorContext (http://localhost:4303/main.js:732:5)\n    at _Observable.subscribe (http://localhost:4303/main.js:995:9)\n    at doInnerSub (http://localhost:4303/main.js:2287:40)\n    at outerNext (http://localhost:4303/main.js:2282:54)\n    at OperatorSubscriber._next (http://localhost:4303/main.js:1091:13)\n    at OperatorSubscriber.next (http://localhost:4303/main.js:800:16)\n    at innerFrom.subscribe.innerSubscriber (http://localhost:4303/main.js:2693:137)\n    at OperatorSubscriber._next (http://localhost:4303/main.js:1091:13)\n    at OperatorSubscriber.next (http://localhost:4303/main.js:800:16)\n    at http://localhost:4303/main.js:1788:20\n    at _ZoneDelegate.invoke (harness:///zone.js:399:28)\n    at Object.onInvoke (http://localhost:4303/main.js:8365:25)\n    at _ZoneDelegate.invoke (harness:///zone.js:398:34)\n    at ZoneImpl.run (harness:///zone.js:114:43)\n    at harness:///zone.js:2538:40\n    at _ZoneDelegate.invokeTask (harness:///zone.js:432:33)\n    at http://localhost:4303/main.js:19546:53\n    at AsyncStackTaggingZoneSpec.onInvokeTask (http://localhost:4303/main.js:19546:34)\n    at _ZoneDelegate.invokeTask (harness:///zone.js:431:38)\n    at Object.onInvokeTask (http://localhost:4303/main.js:8354:25)\n    at _ZoneDelegate.invokeTask (harness:///zone.js:431:38)\n    at ZoneImpl.runTask (harness:///zone.js:162:47)\n    at drainMicroTaskQueue (harness:///zone.js:613:35)\n    at invokeTask (harness:///zone.js:520:21)\n    at ZoneTask.invoke (harness:///zone.js:505:48)\n    at data.args.<computed> (harness:///zone.js:1779:32)"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.948Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "popstate",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.949Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "popstate",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "eventState": {
+          "navigationId": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.950Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-start",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.952Z",
+      "application": "MFE-3",
+      "angularVersion": "20.3.19",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 5
+        },
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.953Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "history.replaceState",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 1
+      },
+      "historyLength": 4,
+      "details": {
+        "state": {
+          "navigationId": 5
+        },
+        "url": "/micro-frontend-3"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T01:00:03.954Z",
+      "application": "SHELL",
+      "angularVersion": "21.2.6",
+      "event": "router.navigation-end",
+      "url": "http://localhost:4200/micro-frontend-3",
+      "historyState": {
+        "navigationId": 5
+      },
+      "historyLength": 4,
+      "details": {
+        "url": "/micro-frontend-3",
+        "from": "/micro-frontend-3"
+      }
+    }
+  ],
+  "metrics": {
+    "rendered": [
+      2,
+      2
+    ],
+    "boundaryBack": [
+      1,
+      1
+    ],
+    "mfeToMfeBack": [
+      0,
+      0
+    ],
+    "car": 2,
+    "failures": 1,
+    "diagnosed": 1,
+    "foreignWrites": 1,
+    "consoleErrors": 2,
+    "bootstrapErrors": []
+  }
+}

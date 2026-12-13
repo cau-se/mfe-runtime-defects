@@ -127,6 +127,23 @@ matrix, with computed colours, is in [`RESULTS.md`](./RESULTS.md).
 | D `@theme inline` | local only | element with a local value resolves; **element without one is transparent** |
 | plain CSS control | local only | indirection transparent, direct reference resolves |
 
+### Every outcome has its own colour
+
+The three token values in the experiment are deliberately distinct, so a
+rendered colour names the scope that decided it and no cell is ambiguous:
+
+| colour | decided by |
+|---|---|
+| `rgb(226, 83, 63)` red | the consuming element's own declaration |
+| `rgb(106, 76, 147)` purple | the design system's build-time constant (B's fallback, C's value) |
+| `rgb(10, 125, 63)` green | another unit writing the shared name at `:root` |
+| `rgba(0, 0, 0, 0)` transparent | nothing — the declaration was discarded |
+
+This gives the experiment a built-in validity test. Comparing each configuration
+across the two scopes shows that exactly the ten conditions where an external
+scope participates change colour when another unit writes at `:root`, and the six
+where the value is decided locally do not move. `RESULTS.md` has that table.
+
 ---
 
 ## What this example contributes to the paper
