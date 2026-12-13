@@ -8,11 +8,16 @@
 // recomputed from the JSON records, so the summary can be regenerated from an
 // archived results/ folder without a browser.
 
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const results = fileURLToPath(new URL('../results/', import.meta.url));
+if (!existsSync(join(results, 'e1')) && !existsSync(join(results, 'tokens'))) {
+  console.error('No results in e2e/results: the test run did not produce any. Nothing to summarize.');
+  process.exit(1);
+}
+mkdirSync(results, { recursive: true });
 const out = [];
 const p = (s = '') => out.push(s);
 
