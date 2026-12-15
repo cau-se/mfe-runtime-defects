@@ -1,6 +1,11 @@
 {
   "name": "micro-frontend-4",
   "version": "0.0.0",
+  "author": {
+    "email": "billy.landonoubissi@stu.uni-kiel.de",
+    "name": "Billy Lando"
+  },
+  "license": "MIT",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",

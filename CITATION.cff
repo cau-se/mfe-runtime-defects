@@ -10,6 +10,8 @@ abstract: >-
 authors:
   - family-names: Lando
     given-names: Billy
+    email: billy.landonoubissi@stu.uni-kiel.de
+    affiliation: "Software Engineering Group, Department of Computer Science, Kiel University"
 repository-code: "https://github.com/cau-se/mfe-runtime-defects"
 keywords:
   - micro-frontends
@@ -20,6 +22,4 @@ keywords:
   - replication package
 version: 0.1.0
 date-released: 2026-12-12
-# After archiving a release on Zenodo, add its DOI:
-# doi: 10.5281/zenodo.XXXXXXX
-# and add `license:` once a LICENSE file is in the repository.
+license: MIT

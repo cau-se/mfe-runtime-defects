@@ -1,6 +1,7 @@
 {
   "name": "micro-frontend-2",
   "version": "0.0.0",
+  "license": "MIT",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -9,7 +10,7 @@
     "test": "ng test"
   },
   "author": {
-    "email": "billyjov@uni-bremen.de",
+    "email": "billy.landonoubissi@stu.uni-kiel.de",
     "name": "Billy Lando"
   },
   "private": true,

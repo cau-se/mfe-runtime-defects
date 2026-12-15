@@ -2,6 +2,11 @@
   "name": "mfe-runtime-defects-e2e",
   "private": true,
   "version": "1.0.0",
+  "author": {
+    "email": "billy.landonoubissi@stu.uni-kiel.de",
+    "name": "Billy Lando"
+  },
+  "license": "MIT",
   "description": "Playwright replication harness for the runtime defects reported in the paper (E1 routing, E2/E3 token resolution, Lit and plain-HTML baselines).",
   "type": "module",
   "scripts": {

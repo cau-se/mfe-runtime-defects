@@ -1,8 +1,9 @@
 {
   "name": "micro-frontend-1",
   "version": "0.0.0",
+  "license": "MIT",
   "author": {
-    "email": "billyjov@uni-bremen.de",
+    "email": "billy.landonoubissi@stu.uni-kiel.de",
     "name": "Billy Lando"
   },
   "scripts": {

@@ -16,7 +16,7 @@
     "verify": "npm run build && npm run probes"
   },
   "keywords": [],
-  "author": "Billy Lando <billyjov@uni-bremen.de>",
+  "author": "Billy Lando <billy.landonoubissi@stu.uni-kiel.de>",
   "license": "MIT",
   "type": "commonjs",
   "dependencies": {

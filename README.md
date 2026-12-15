@@ -384,3 +384,7 @@ defects are invisible to static tooling for three reasons:
    browser URL, `window.history`, the `window` object) **are outside the
    analysis scope** of any per-micro-frontend tool.
 
+
+## License
+
+The code and data in this repository are released under the [MIT License](LICENSE).
